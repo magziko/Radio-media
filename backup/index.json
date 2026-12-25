@@ -1,0 +1,97 @@
+{
+ "v": 1,
+ "updated": "2026-12-25",
+ "base": {
+  "jsdelivr": "https://cdn.jsdelivr.net/gh/magziko/Radio-media@main/",
+  "raw": "https://raw.githubusercontent.com/magziko/Radio-media/main/"
+ },
+ "cards": {
+  "adhkar/allahumma-salli-wa-sallim-ala-nabiyyina-muhammad": {
+   "p": "backup/adhkar/allahumma-salli-wa-sallim-ala-nabiyyina-muhammad.mp3",
+   "h": "jsdelivr",
+   "s": 4001744,
+   "d": 538.4,
+   "b": 59.5
+  },
+  "adhkar/salawat-2": {
+   "p": "backup/adhkar/salawat-2.mp3",
+   "h": "jsdelivr",
+   "s": 608267,
+   "d": 25.3,
+   "b": 192.6
+  },
+  "adhkar/alayhi-as-salatu-wa-as-salam": {
+   "p": "backup/adhkar/alayhi-as-salatu-wa-as-salam.mp3",
+   "h": "jsdelivr",
+   "s": 461564,
+   "d": 19.2,
+   "b": 192.8
+  },
+  "adhkar/allahumma-salli-ala-muhammad-wa-ala-aal-muhammad-kama-sallay": {
+   "p": "backup/adhkar/kama-sallay-ibrahimiyya.mp3",
+   "h": "jsdelivr",
+   "s": 880359,
+   "d": 36.6,
+   "b": 192.3
+  },
+  "adhkar/salla-allahu-alayhi-wa-aalihi-wa-sallam": {
+   "p": "backup/adhkar/salla-allahu-alayhi-wa-aalihi-wa-sallam.mp3",
+   "h": "jsdelivr",
+   "s": 657795,
+   "d": 27.3,
+   "b": 192.5
+  },
+  "adhkar/salawat-radio": {
+   "p": "backup/adhkar/salawat-radio.mp3",
+   "h": "jsdelivr",
+   "s": 6822078,
+   "d": 426.3,
+   "b": 128.0
+  },
+  "adhkar/prayer-upon-the-prophet-reminder": {
+   "p": "backup/adhkar/prayer-reminder.mp3",
+   "h": "jsdelivr",
+   "s": 5534408,
+   "d": 343.5,
+   "b": 128.9
+  },
+  "quran-radio-stations-extra/verse-of-salawat-on-the-prophet": {
+   "p": "backup/quran-extra/verse-of-salawat-on-the-prophet.mp3",
+   "h": "jsdelivr",
+   "s": 444021,
+   "d": 27.7,
+   "b": 128.3
+  },
+  "sira/salat-ala-nabi-broadcast": {
+   "p": "backup/sira/salat-ala-nabi-broadcast-18m41s.mp3",
+   "h": "raw",
+   "s": 26943281,
+   "d": 1121.0,
+   "b": 192.3
+  },
+  "reciters/sheikh-mohamed-hamed-gazya-mp3": {
+   "p": "backup/reciters/sheikh-mohamed-hamed-gazya-mp3/001-fatiha.mp3",
+   "h": "jsdelivr",
+   "s": 1234122,
+   "d": 51.4,
+   "b": 192.3
+  },
+  "adhkar/salawat-allahumma-salli-ala-muhammad": {
+   "p": "salawat/cuts/allahumma-salli-ala-muhammad-315.mp3",
+   "h": "jsdelivr",
+   "s": null,
+   "d": null,
+   "b": null
+  },
+  "adhkar/salawat-amjad-azwajuhu-wa-dhurriyyatuhu": {
+   "p": "salawat/cuts/azwajuhu-wa-dhurriyyatuhu-214.mp3",
+   "h": "jsdelivr",
+   "s": null,
+   "d": null,
+   "b": null
+  }
+ },
+ "urls": {
+  "https://archive.org/download/salawat-radio-combined/Salawat_Radio_combined.mp3": "sira/salat-ala-nabi-broadcast"
+ }
+}
