@@ -1,0 +1,19 @@
+Site source snapshots - uploaded 2026-12-30 (Africa/Cairo)
+
+Radio site  : https://github.com/magziko/Radio
+  last commit: 33c3652bac164419ab2247f54696948a18e24d01
+  message    : i18n: add the reciter filter chip labels to the 67 language files
+  date       : 2026-12-30 11:18 +0200
+  file       : radio-site-source-2026-12-30.zip
+
+eQuran site : https://github.com/magziko/equran
+  last commit: 16a2f1c775cd6262f5ab2265e179c574a1f1a0ad
+  message    : Add files via upload
+  date       : 2026-12-29 11:20 +0200
+  file       : equran-site-source-2026-12-30.zip
+
+Latest app versions at upload time:
+  Radio (Quran Radio Ma) : 4.9.95  versionCode 347
+  eQuran                 : 2.0.3   versionCode 127
+
+The zips are git archive of the main branch HEAD: tracked files only, no .git history.
