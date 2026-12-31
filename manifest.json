@@ -1,0 +1,121 @@
+[
+ {
+  "file": "adhan/refaat.mp3",
+  "name": "محمد رفعت",
+  "dur": "3:15",
+  "size": 3226909,
+  "kind": "أذان عادي"
+ },
+ {
+  "file": "adhan/abdulbasit.mp3",
+  "name": "عبد الباسط عبد الصمد",
+  "dur": "3:07",
+  "size": 4492938,
+  "kind": "أذان عادي"
+ },
+ {
+  "file": "adhan/husary.mp3",
+  "name": "محمود خليل الحصري",
+  "dur": "3:03",
+  "size": 3032989,
+  "kind": "أذان عادي"
+ },
+ {
+  "file": "adhan/naqshbandi.mp3",
+  "name": "سيد النقشبندي",
+  "dur": "2:47",
+  "size": 2773789,
+  "kind": "أذان عادي"
+ },
+ {
+  "file": "adhan/alimahmoud.mp3",
+  "name": "علي محمود",
+  "dur": "2:41",
+  "size": 2678941,
+  "kind": "أذان عادي"
+ },
+ {
+  "file": "adhan/shashae.mp3",
+  "name": "عبد الفتاح الشعشاعي",
+  "dur": "2:58",
+  "size": 2962620,
+  "kind": "أذان عادي"
+ },
+ {
+  "file": "adhan/behtimi.mp3",
+  "name": "كامل يوسف البهتيمي",
+  "dur": "2:43",
+  "size": 2711197,
+  "kind": "أذان عادي"
+ },
+ {
+  "file": "adhan/shuaisha.mp3",
+  "name": "أبو العينين شعيشع",
+  "dur": "3:46",
+  "size": 3719581,
+  "kind": "أذان عادي"
+ },
+ {
+  "file": "adhan/mostafa-ismail.mp3",
+  "name": "مصطفى إسماعيل",
+  "dur": "3:06",
+  "size": 3082993,
+  "kind": "أذان عادي"
+ },
+ {
+  "file": "adhan/banna.mp3",
+  "name": "محمود علي البنا",
+  "dur": "2:51",
+  "size": 2851741,
+  "kind": "أذان عادي"
+ },
+ {
+  "file": "adhan/minshawi.mp3",
+  "name": "محمد صديق المنشاوي",
+  "dur": "3:11",
+  "size": 4682730,
+  "kind": "أذان عادي"
+ },
+ {
+  "file": "adhan/fashni.mp3",
+  "name": "طه الفشني",
+  "dur": "2:25",
+  "size": 400093,
+  "kind": "أذان عادي"
+ },
+ {
+  "file": "adhan/fajr/abdulbasit-1.mp3",
+  "name": "عبد الباسط عبد الصمد (١)",
+  "dur": "4:53",
+  "size": 11809225,
+  "kind": "أذان فجر"
+ },
+ {
+  "file": "adhan/fajr/abdulbasit-2.mp3",
+  "name": "عبد الباسط عبد الصمد (٢)",
+  "dur": "3:13",
+  "size": 3160432,
+  "kind": "أذان فجر"
+ },
+ {
+  "file": "adhan/fajr/emran.mp3",
+  "name": "محمد عمران",
+  "dur": "3:07",
+  "size": 3097621,
+  "kind": "أذان فجر"
+ },
+ {
+  "file": "adhan/fajr/fashni.mp3",
+  "name": "طه الفشني",
+  "dur": "4:02",
+  "size": 593773,
+  "kind": "أذان فجر"
+ },
+ {
+  "file": "adhan/fajr/cairo-radio.mp3",
+  "name": "أذان الفجر — القاهرة (تسجيل الإذاعة)",
+  "dur": "4:06",
+  "size": 491648,
+  "kind": "أذان فجر"
+ }
+]
